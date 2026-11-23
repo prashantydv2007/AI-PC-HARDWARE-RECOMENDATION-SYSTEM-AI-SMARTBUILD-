@@ -1,0 +1,5 @@
+id,name,brand,mouse_type,dpi_max,connectivity,price_inr,buy_link_amazon,buy_link_flipkart
+ms_1,Logitech G102 LightSync,Logitech,Gaming Optical,8000,Wired,1395,https://www.amazon.in/s?k=Logitech+G102+LightSync+mouse,https://www.flipkart.com/search?q=Logitech+G102+LightSync+mouse
+ms_2,Razer DeathAdder Essential,Razer,Ergonomic Optical,6400,Wired,1299,https://www.amazon.in/s?k=Razer+DeathAdder+Essential+mouse,https://www.flipkart.com/search?q=Razer+DeathAdder+Essential+mouse
+ms_3,Logitech G304 Lightspeed,Logitech,Esports HERO Sensor,12000,Wireless,2695,https://www.amazon.in/s?k=Logitech+G304+Lightspeed+wireless+mouse,https://www.flipkart.com/search?q=Logitech+G304+Lightspeed+wireless+mouse
+ms_4,Razer Viper V3 HyperSpeed,Razer,Pro Focus 30K Optical,25600,Wireless,5999,https://www.amazon.in/s?k=Razer+Viper+V3+HyperSpeed+mouse,https://www.flipkart.com/search?q=Razer+Viper+V3+HyperSpeed+mouse

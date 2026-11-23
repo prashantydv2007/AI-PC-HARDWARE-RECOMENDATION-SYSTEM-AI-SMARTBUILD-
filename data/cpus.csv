@@ -1,0 +1,17 @@
+id,name,brand,cores,threads,base_clock_ghz,boost_clock_ghz,socket,tdp_w,benchmark_score,gaming_score,productivity_score,price_inr,has_igpu,buy_link_amazon,buy_link_flipkart
+cpu_1,Intel Core i3-12100F,Intel,4,8,3.3,4.3,LGA1700,58,14100,68,55,7890,0,https://www.amazon.in/s?k=Intel+Core+i3+12100F+processor,https://www.flipkart.com/search?q=Intel+Core+i3+12100F+processor
+cpu_2,AMD Ryzen 5 5600,AMD,6,12,3.5,4.4,AM4,65,21700,78,72,10790,0,https://www.amazon.in/s?k=AMD+Ryzen+5+5600+processor,https://www.flipkart.com/search?q=AMD+Ryzen+5+5600+processor
+cpu_3,Intel Core i5-12400F,Intel,6,12,2.5,4.4,LGA1700,65,19500,77,70,9960,0,https://www.amazon.in/s?k=Intel+Core+i5+12400F+processor,https://www.flipkart.com/search?q=Intel+Core+i5+12400F+processor
+cpu_4,Intel Core i5-13400F,Intel,10,16,2.5,4.6,LGA1700,65,25800,82,80,15350,0,https://www.amazon.in/s?k=Intel+Core+i5+13400F+processor,https://www.flipkart.com/search?q=Intel+Core+i5+13400F+processor
+cpu_5,AMD Ryzen 5 7600,AMD,6,12,3.8,5.1,AM5,65,27200,88,82,16190,1,https://www.amazon.in/s?k=AMD+Ryzen+5+7600+processor,https://www.flipkart.com/search?q=AMD+Ryzen+5+7600+processor
+cpu_6,AMD Ryzen 7 5700X,AMD,8,16,3.4,4.6,AM4,65,26800,81,84,14110,0,https://www.amazon.in/s?k=AMD+Ryzen+7+5700X+processor,https://www.flipkart.com/search?q=AMD+Ryzen+7+5700X+processor
+cpu_7,Intel Core i5-13600K,Intel,14,20,3.5,5.1,LGA1700,125,38400,92,93,22410,1,https://www.amazon.in/s?k=Intel+Core+i5+13600K+processor,https://www.flipkart.com/search?q=Intel+Core+i5+13600K+processor
+cpu_8,AMD Ryzen 7 7700X,AMD,8,16,4.5,5.4,AM5,105,36100,91,91,24070,1,https://www.amazon.in/s?k=AMD+Ryzen+7+7700X+processor,https://www.flipkart.com/search?q=AMD+Ryzen+7+7700X+processor
+cpu_9,AMD Ryzen 7 7800X3D,AMD,8,16,4.2,5.0,AM5,120,34500,100,88,31540,1,https://www.amazon.in/s?k=AMD+Ryzen+7+7800X3D+processor,https://www.flipkart.com/search?q=AMD+Ryzen+7+7800X3D+processor
+cpu_10,Intel Core i7-14700K,Intel,20,28,3.4,5.6,LGA1700,125,53200,95,98,32370,1,https://www.amazon.in/s?k=Intel+Core+i7+14700K+processor,https://www.flipkart.com/search?q=Intel+Core+i7+14700K+processor
+cpu_11,AMD Ryzen 9 7900X,AMD,12,24,4.7,5.6,AM5,170,52100,93,97,31540,1,https://www.amazon.in/s?k=AMD+Ryzen+9+7900X+processor,https://www.flipkart.com/search?q=AMD+Ryzen+9+7900X+processor
+cpu_12,AMD Ryzen 9 7950X,AMD,16,32,4.5,5.7,AM5,170,63400,94,100,43160,1,https://www.amazon.in/s?k=AMD+Ryzen+9+7950X+processor,https://www.flipkart.com/search?q=AMD+Ryzen+9+7950X+processor
+cpu_13,Intel Core i9-14900K,Intel,24,32,3.2,6.0,LGA1700,125,60800,97,100,45240,1,https://www.amazon.in/s?k=Intel+Core+i9+14900K+processor,https://www.flipkart.com/search?q=Intel+Core+i9+14900K+processor
+cpu_14,AMD Ryzen 5 5500,AMD,6,12,3.6,4.2,AM4,65,19800,72,66,7050,0,https://www.amazon.in/s?k=AMD+Ryzen+5+5500+processor,https://www.flipkart.com/search?q=AMD+Ryzen+5+5500+processor
+cpu_15,Intel Core i3-14100,Intel,4,8,3.5,4.7,LGA1700,60,15200,70,58,9540,1,https://www.amazon.in/s?k=Intel+Core+i3+14100+processor,https://www.flipkart.com/search?q=Intel+Core+i3+14100+processor
+cpu_16,Intel Core i5-14600KF,Intel,14,20,3.5,5.3,LGA1700,125,39500,93,94,24480,0,https://www.amazon.in/s?k=Intel+Core+i5+14600KF+processor,https://www.flipkart.com/search?q=Intel+Core+i5+14600KF+processor

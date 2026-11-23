@@ -1,0 +1,12 @@
+id,name,brand,capacity_gb,type,speed_mhz,modules,cas_latency,price_inr,buy_link_amazon,buy_link_flipkart
+ram_1,Silicon Power 8GB DDR4,Silicon Power,8,DDR4,3200,1x8GB,CL16,1490,https://www.amazon.in/s?k=Silicon+Power+8GB+DDR4+3200+RAM,https://www.flipkart.com/search?q=Silicon+Power+8GB+DDR4+3200+RAM
+ram_2,Silicon Power Gaming 16GB (2x8GB) DDR4-3200,Silicon Power,16,DDR4,3200,2x8GB,CL16,2740,https://www.amazon.in/s?k=16GB+DDR4+3200+RAM+kit,https://www.flipkart.com/search?q=16GB+DDR4+3200+RAM+kit
+ram_3,Corsair Vengeance LPX 16GB (2x8GB) DDR4-3600,Corsair,16,DDR4,3600,2x8GB,CL18,3490,https://www.amazon.in/s?k=Corsair+Vengeance+LPX+16GB+DDR4+3600,https://www.flipkart.com/search?q=Corsair+Vengeance+LPX+16GB+DDR4+3600
+ram_4,Corsair Vengeance LPX 32GB (2x16GB) DDR4-3200,Corsair,32,DDR4,3200,2x16GB,CL16,5150,https://www.amazon.in/s?k=Corsair+Vengeance+LPX+32GB+DDR4+3200,https://www.flipkart.com/search?q=Corsair+Vengeance+LPX+32GB+DDR4+3200
+ram_5,G.Skill Ripjaws V 32GB (2x16GB) DDR4-3600,G.Skill,32,DDR4,3600,2x16GB,CL16,5980,https://www.amazon.in/s?k=G.Skill+Ripjaws+V+32GB+DDR4+3600,https://www.flipkart.com/search?q=G.Skill+Ripjaws+V+32GB+DDR4+3600
+ram_6,Crucial 16GB (2x8GB) DDR5-4800,Crucial,16,DDR5,4800,2x8GB,CL40,4150,https://www.amazon.in/s?k=Crucial+16GB+DDR5+4800+RAM,https://www.flipkart.com/search?q=Crucial+16GB+DDR5+4800+RAM
+ram_7,Crucial Pro 32GB (2x16GB) DDR5-5600,Crucial,32,DDR5,5600,2x16GB,CL46,7050,https://www.amazon.in/s?k=Crucial+Pro+32GB+DDR5+5600,https://www.flipkart.com/search?q=Crucial+Pro+32GB+DDR5+5600
+ram_8,TEAMGROUP T-Force Delta RGB 32GB (2x16GB) DDR5-6000,TEAMGROUP,32,DDR5,6000,2x16GB,CL30,8470,https://www.amazon.in/s?k=TEAMGROUP+T-Force+Delta+32GB+DDR5+6000,https://www.flipkart.com/search?q=TEAMGROUP+T-Force+Delta+32GB+DDR5+6000
+ram_9,G.Skill Flare X5 32GB (2x16GB) DDR5-6000,G.Skill,32,DDR5,6000,2x16GB,CL30,8710,https://www.amazon.in/s?k=G.Skill+Flare+X5+32GB+DDR5+6000,https://www.flipkart.com/search?q=G.Skill+Flare+X5+32GB+DDR5+6000
+ram_10,Corsair Vengeance 64GB (2x32GB) DDR5-6000,Corsair,64,DDR5,6000,2x32GB,CL30,17430,https://www.amazon.in/s?k=Corsair+Vengeance+64GB+DDR5+6000,https://www.flipkart.com/search?q=Corsair+Vengeance+64GB+DDR5+6000
+ram_11,G.Skill Trident Z5 64GB (2x32GB) DDR5-6400,G.Skill,64,DDR5,6400,2x32GB,CL32,19090,https://www.amazon.in/s?k=G.Skill+Trident+Z5+64GB+DDR5+6400,https://www.flipkart.com/search?q=G.Skill+Trident+Z5+64GB+DDR5+6400

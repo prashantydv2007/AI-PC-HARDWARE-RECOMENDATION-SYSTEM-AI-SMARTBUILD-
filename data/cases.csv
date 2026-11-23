@@ -1,0 +1,7 @@
+id,name,brand,form_factor,max_gpu_len_mm,included_fans,price_inr
+case_1,Deepcool MATREXX 40 3FS,Deepcool,Micro-ATX,320,3,3735
+case_2,Montech AIR 903 BASE,Montech,ATX,400,3,5395
+case_3,NZXT H5 Flow,NZXT,ATX,365,2,7055
+case_4,Corsair 4000D Airflow,Corsair,ATX,360,2,7387
+case_5,Lian Li LANCOOL 216,Lian Li,ATX,392,3,8217
+case_6,Fractal Design North,Fractal Design,ATX,355,2,11537

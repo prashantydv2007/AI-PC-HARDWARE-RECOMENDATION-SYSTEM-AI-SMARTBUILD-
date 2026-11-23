@@ -1,0 +1,7 @@
+id,name,brand,size_inch,panel_type,resolution,refresh_rate_hz,response_time_ms,price_inr,buy_link_amazon,buy_link_flipkart
+mon_1,BenQ GW2480 24" FHD,BenQ,24.0,IPS,1080p,75,5,8490,https://www.amazon.in/s?k=BenQ+GW2480+24+inch+monitor,https://www.flipkart.com/search?q=BenQ+GW2480+24+inch+monitor
+mon_2,LG UltraGear 24GN65R 24",LG,24.0,IPS,1080p,144,1,11999,https://www.amazon.in/s?k=LG+UltraGear+24+inch+144Hz+monitor,https://www.flipkart.com/search?q=LG+UltraGear+24+inch+144Hz+monitor
+mon_3,Acer Nitro XV272U 27" 180Hz,Acer,27.0,IPS,1440p,180,1,16999,https://www.amazon.in/s?k=Acer+Nitro+XV272U+27+inch+180Hz,https://www.flipkart.com/search?q=Acer+Nitro+XV272U+27+inch+180Hz
+mon_4,Samsung Odyssey G5 27" Curved,Samsung,27.0,VA,1440p,165,1,19990,https://www.amazon.in/s?k=Samsung+Odyssey+G5+27+inch+1440p,https://www.flipkart.com/search?q=Samsung+Odyssey+G5+27+inch+1440p
+mon_5,LG UltraFine 27UP650 4K,LG,27.0,IPS,4K,60,5,28990,https://www.amazon.in/s?k=LG+27UP650+4K+IPS+monitor,https://www.flipkart.com/search?q=LG+27UP650+4K+IPS+monitor
+mon_6,LG UltraGear 27GS95QE OLED,LG,27.0,OLED,1440p,240,1,64990,https://www.amazon.in/s?k=LG+UltraGear+27+OLED+240Hz,https://www.flipkart.com/search?q=LG+UltraGear+27+OLED+240Hz

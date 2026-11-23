@@ -1,0 +1,5 @@
+id,name,brand,kb_type,switch_type,connectivity,price_inr,buy_link_amazon,buy_link_flipkart
+kb_1,Logitech K120 Durable,Logitech,Membrane,Quiet Membrane,Wired,699,https://www.amazon.in/s?k=Logitech+K120+keyboard,https://www.flipkart.com/search?q=Logitech+K120+keyboard
+kb_2,Redragon K552 Kumara,Redragon,Mechanical,Outemu Red Switches,Wired,2499,https://www.amazon.in/s?k=Redragon+K552+Kumara+mechanical+keyboard,https://www.flipkart.com/search?q=Redragon+K552+Kumara+mechanical+keyboard
+kb_3,Royal Kludge RK61 RGB,Royal Kludge,Mechanical,Hot-Swap Linear Red,Wireless,3499,https://www.amazon.in/s?k=Royal+Kludge+RK61+mechanical+keyboard,https://www.flipkart.com/search?q=Royal+Kludge+RK61+mechanical+keyboard
+kb_4,Keychron K2 V2 Wireless,Keychron,Mechanical,Gateron Brown Tactile,Wireless,7999,https://www.amazon.in/s?k=Keychron+K2+V2+mechanical+keyboard,https://www.flipkart.com/search?q=Keychron+K2+V2+mechanical+keyboard

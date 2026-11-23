@@ -1,0 +1,11 @@
+id,name,brand,wattage_w,efficiency_rating,modularity,price_inr,buy_link_amazon,buy_link_flipkart
+psu_1,Thermaltake Smart 500W,Thermaltake,500,80+ White,Non-Modular,3320,https://www.amazon.in/s?k=Thermaltake+Smart+500W+power+supply,https://www.flipkart.com/search?q=Thermaltake+Smart+500W+power+supply
+psu_2,MSI MAG A550BN 550W,MSI,550,80+ Bronze,Non-Modular,4320,https://www.amazon.in/s?k=MSI+MAG+A550BN+550W+power+supply,https://www.flipkart.com/search?q=MSI+MAG+A550BN+550W+power+supply
+psu_3,Corsair CX650M 650W,Corsair,650,80+ Bronze,Semi-Modular,5390,https://www.amazon.in/s?k=Corsair+CX650M+650W+power+supply,https://www.flipkart.com/search?q=Corsair+CX650M+650W+power+supply
+psu_4,Thermaltake Toughpower GX2 600W,Thermaltake,600,80+ Gold,Non-Modular,4980,https://www.amazon.in/s?k=Thermaltake+Toughpower+GX2+600W,https://www.flipkart.com/search?q=Thermaltake+Toughpower+GX2+600W
+psu_5,Corsair RM750e 750W,Corsair,750,80+ Gold,Fully Modular,8220,https://www.amazon.in/s?k=Corsair+RM750e+750W+power+supply,https://www.flipkart.com/search?q=Corsair+RM750e+750W+power+supply
+psu_6,be quiet! Pure Power 12 M 750W,be quiet!,750,80+ Gold,Fully Modular,9130,https://www.amazon.in/s?k=be+quiet+Pure+Power+12+M+750W,https://www.flipkart.com/search?q=be+quiet+Pure+Power+12+M+750W
+psu_7,Corsair RM850x 850W,Corsair,850,80+ Gold,Fully Modular,10380,https://www.amazon.in/s?k=Corsair+RM850x+850W+power+supply,https://www.flipkart.com/search?q=Corsair+RM850x+850W+power+supply
+psu_8,Montech TITAN GOLD 850W,Montech,850,80+ Gold,Fully Modular,9540,https://www.amazon.in/s?k=Montech+TITAN+GOLD+850W,https://www.flipkart.com/search?q=Montech+TITAN+GOLD+850W
+psu_9,Corsair RM1000e 1000W,Corsair,1000,80+ Gold,Fully Modular,12860,https://www.amazon.in/s?k=Corsair+RM1000e+1000W+power+supply,https://www.flipkart.com/search?q=Corsair+RM1000e+1000W+power+supply
+psu_10,Seasonic Vertex GX-1200 1200W,Seasonic,1200,80+ Gold,Fully Modular,18260,https://www.amazon.in/s?k=Seasonic+Vertex+GX-1200+1200W,https://www.flipkart.com/search?q=Seasonic+Vertex+GX-1200+1200W

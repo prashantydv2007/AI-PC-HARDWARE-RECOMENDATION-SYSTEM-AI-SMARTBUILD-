@@ -1,0 +1,20 @@
+id,name,brand,vram_gb,vram_type,tdp_w,benchmark_score,gaming_score,ml_score,resolution_target,price_inr,buy_link_amazon,buy_link_flipkart
+gpu_0,Integrated Graphics (APU / iGPU),Integrated,0,Shared,15,2500,20,10,720p/Casual,0,https://www.amazon.in/s?k=Integrated+Graphics+processor,https://www.flipkart.com/search?q=Integrated+Graphics+processor
+gpu_1,AMD Radeon RX 6600,AMD,8,GDDR6,132,15200,68,45,1080p,16180,https://www.amazon.in/s?k=AMD+Radeon+RX+6600+graphics+card,https://www.flipkart.com/search?q=AMD+Radeon+RX+6600+graphics+card
+gpu_2,Intel Arc A580,Intel,8,GDDR6,185,15000,66,55,1080p,13690,https://www.amazon.in/s?k=Intel+Arc+A580+graphics+card,https://www.flipkart.com/search?q=Intel+Arc+A580+graphics+card
+gpu_3,NVIDIA GeForce RTX 3060,NVIDIA,12,GDDR6,170,17100,74,75,1080p,23240,https://www.amazon.in/s?k=NVIDIA+GeForce+RTX+3060+12GB,https://www.flipkart.com/search?q=NVIDIA+GeForce+RTX+3060+12GB
+gpu_4,AMD Radeon RX 7600,AMD,8,GDDR6,165,18300,76,50,1080p,21160,https://www.amazon.in/s?k=AMD+Radeon+RX+7600+graphics+card,https://www.flipkart.com/search?q=AMD+Radeon+RX+7600+graphics+card
+gpu_5,NVIDIA GeForce RTX 4060,NVIDIA,8,GDDR6,115,19800,80,82,1080p_Ultra,24480,https://www.amazon.in/s?k=NVIDIA+GeForce+RTX+4060+graphics+card,https://www.flipkart.com/search?q=NVIDIA+GeForce+RTX+4060+graphics+card
+gpu_6,AMD Radeon RX 6700 XT,AMD,12,GDDR6,230,22500,84,58,1440p,27390,https://www.amazon.in/s?k=AMD+Radeon+RX+6700+XT+graphics+card,https://www.flipkart.com/search?q=AMD+Radeon+RX+6700+XT+graphics+card
+gpu_7,NVIDIA GeForce RTX 4060 Ti 8GB,NVIDIA,8,GDDR6,160,22900,85,85,1440p,31120,https://www.amazon.in/s?k=NVIDIA+GeForce+RTX+4060+Ti+8GB,https://www.flipkart.com/search?q=NVIDIA+GeForce+RTX+4060+Ti+8GB
+gpu_8,NVIDIA GeForce RTX 4060 Ti 16GB,NVIDIA,16,GDDR6,165,23100,85,92,1440p,36520,https://www.amazon.in/s?k=NVIDIA+GeForce+RTX+4060+Ti+16GB,https://www.flipkart.com/search?q=NVIDIA+GeForce+RTX+4060+Ti+16GB
+gpu_9,AMD Radeon RX 7700 XT,AMD,12,GDDR6,245,26800,88,65,1440p,34030,https://www.amazon.in/s?k=AMD+Radeon+RX+7700+XT+graphics+card,https://www.flipkart.com/search?q=AMD+Radeon+RX+7700+XT+graphics+card
+gpu_10,AMD Radeon RX 7800 XT,AMD,16,GDDR6,263,31200,92,72,1440p_Ultra,40670,https://www.amazon.in/s?k=AMD+Radeon+RX+7800+XT+graphics+card,https://www.flipkart.com/search?q=AMD+Radeon+RX+7800+XT+graphics+card
+gpu_11,NVIDIA GeForce RTX 4070 Super,NVIDIA,12,GDDR6X,220,32800,94,94,1440p_Ultra,48970,https://www.amazon.in/s?k=NVIDIA+GeForce+RTX+4070+Super,https://www.flipkart.com/search?q=NVIDIA+GeForce+RTX+4070+Super
+gpu_12,NVIDIA GeForce RTX 4070 Ti Super,NVIDIA,16,GDDR6X,285,38500,96,96,4K,64740,https://www.amazon.in/s?k=NVIDIA+GeForce+RTX+4070+Ti+Super,https://www.flipkart.com/search?q=NVIDIA+GeForce+RTX+4070+Ti+Super
+gpu_13,AMD Radeon RX 7900 XT,AMD,20,GDDR6,315,39200,96,80,4K,57270,https://www.amazon.in/s?k=AMD+Radeon+RX+7900+XT+graphics+card,https://www.flipkart.com/search?q=AMD+Radeon+RX+7900+XT+graphics+card
+gpu_14,AMD Radeon RX 7900 XTX,AMD,24,GDDR6,355,44500,98,85,4K,75530,https://www.amazon.in/s?k=AMD+Radeon+RX+7900+XTX+graphics+card,https://www.flipkart.com/search?q=AMD+Radeon+RX+7900+XTX+graphics+card
+gpu_15,NVIDIA GeForce RTX 4080 Super,NVIDIA,16,GDDR6X,320,44800,98,98,4K,80510,https://www.amazon.in/s?k=NVIDIA+GeForce+RTX+4080+Super,https://www.flipkart.com/search?q=NVIDIA+GeForce+RTX+4080+Super
+gpu_16,NVIDIA GeForce RTX 4090,NVIDIA,24,GDDR6X,450,56000,100,100,4K_Extreme,145250,https://www.amazon.in/s?k=NVIDIA+GeForce+RTX+4090+graphics+card,https://www.flipkart.com/search?q=NVIDIA+GeForce+RTX+4090+graphics+card
+gpu_17,AMD Radeon RX 6500 XT,AMD,4,GDDR6,107,9500,45,25,720p/1080p_Low,10790,https://www.amazon.in/s?k=AMD+Radeon+RX+6500+XT+graphics+card,https://www.flipkart.com/search?q=AMD+Radeon+RX+6500+XT+graphics+card
+gpu_18,NVIDIA GeForce GTX 1650,NVIDIA,4,GDDR6,75,8100,40,30,1080p_Low,11620,https://www.amazon.in/s?k=NVIDIA+GeForce+GTX+1650+graphics+card,https://www.flipkart.com/search?q=NVIDIA+GeForce+GTX+1650+graphics+card

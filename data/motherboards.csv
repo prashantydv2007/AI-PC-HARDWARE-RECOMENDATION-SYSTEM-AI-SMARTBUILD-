@@ -1,0 +1,11 @@
+id,name,brand,socket,chipset,ram_type,max_ram_gb,ram_slots,form_factor,pcie_gen,price_inr,buy_link_amazon,buy_link_flipkart
+mb_1,ASRock B450M-HDV R4.0,ASRock,AM4,B450,DDR4,64,2,Micro-ATX,3.0,4980,https://www.amazon.in/s?k=ASRock+B450M-HDV+R4.0+motherboard,https://www.flipkart.com/search?q=ASRock+B450M-HDV+R4.0+motherboard
+mb_2,MSI B550M PRO-VDH WiFi,MSI,AM4,B550,DDR4,128,4,Micro-ATX,4.0,8220,https://www.amazon.in/s?k=MSI+B550M+PRO-VDH+WiFi+motherboard,https://www.flipkart.com/search?q=MSI+B550M+PRO-VDH+WiFi+motherboard
+mb_3,ASUS ROG STRIX B550-F Gaming,ASUS,AM4,B550,DDR4,128,4,ATX,4.0,13690,https://www.amazon.in/s?k=ASUS+ROG+STRIX+B550-F+Gaming+motherboard,https://www.flipkart.com/search?q=ASUS+ROG+STRIX+B550-F+Gaming+motherboard
+mb_4,MSI PRO H610M-G DDR4,MSI,LGA1700,H610,DDR4,64,2,Micro-ATX,4.0,6220,https://www.amazon.in/s?k=MSI+PRO+H610M-G+DDR4+motherboard,https://www.flipkart.com/search?q=MSI+PRO+H610M-G+DDR4+motherboard
+mb_5,ASRock B660M Pro RS DDR4,ASRock,LGA1700,B660,DDR4,128,4,Micro-ATX,4.0,7880,https://www.amazon.in/s?k=ASRock+B660M+Pro+RS+DDR4+motherboard,https://www.flipkart.com/search?q=ASRock+B660M+Pro+RS+DDR4+motherboard
+mb_6,MSI B760 GAMING PLUS WIFI DDR5,MSI,LGA1700,B760,DDR5,192,4,ATX,5.0,12860,https://www.amazon.in/s?k=MSI+B760+GAMING+PLUS+WIFI+DDR5+motherboard,https://www.flipkart.com/search?q=MSI+B760+GAMING+PLUS+WIFI+DDR5+motherboard
+mb_7,Gigabyte Z790 AORUS ELITE AX,Gigabyte,LGA1700,Z790,DDR5,192,4,ATX,5.0,19090,https://www.amazon.in/s?k=Gigabyte+Z790+AORUS+ELITE+AX+motherboard,https://www.flipkart.com/search?q=Gigabyte+Z790+AORUS+ELITE+AX+motherboard
+mb_8,ASRock B650M-HDV/M.2,ASRock,AM5,B650,DDR5,96,2,Micro-ATX,5.0,9540,https://www.amazon.in/s?k=ASRock+B650M-HDV%2FM.2+motherboard,https://www.flipkart.com/search?q=ASRock+B650M-HDV%2FM.2+motherboard
+mb_9,MSI MAG B650 TOMAHAWK WIFI,MSI,AM5,B650,DDR5,192,4,ATX,5.0,16180,https://www.amazon.in/s?k=MSI+MAG+B650+TOMAHAWK+WIFI+motherboard,https://www.flipkart.com/search?q=MSI+MAG+B650+TOMAHAWK+WIFI+motherboard
+mb_10,ASUS TUF GAMING X670E-PLUS WIFI,ASUS,AM5,X670E,DDR5,192,4,ATX,5.0,22410,https://www.amazon.in/s?k=ASUS+TUF+GAMING+X670E-PLUS+WIFI+motherboard,https://www.flipkart.com/search?q=ASUS+TUF+GAMING+X670E-PLUS+WIFI+motherboard

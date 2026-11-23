@@ -1,0 +1,19 @@
+build_name,target_budget_inr,primary_usecase,resolution_target,cpu_weight,gpu_weight,ram_weight,storage_weight,cpu_id,gpu_id,mb_id,ram_id,ssd_id,psu_id,case_id
+Budget Office / Daily,33200,Office / General,1080p,0.40,0.05,0.25,0.15,cpu_15,gpu_0,mb_4,ram_2,ssd_2,psu_1,case_1
+Entry Level 1080p Gaming,49800,Gaming,1080p,0.22,0.40,0.12,0.10,cpu_2,gpu_1,mb_1,ram_2,ssd_2,psu_2,case_1
+Solid 1080p High-FPS Esports,66400,Gaming,1080p,0.22,0.45,0.10,0.09,cpu_3,gpu_5,mb_4,ram_2,ssd_3,psu_3,case_2
+Value 1440p Gaming Rig,83000,Gaming,1440p,0.20,0.48,0.10,0.08,cpu_5,gpu_6,mb_8,ram_6,ssd_3,psu_4,case_2
+Sweet Spot 1440p Ultra,107900,Gaming,1440p,0.18,0.50,0.10,0.08,cpu_5,gpu_10,mb_8,ram_8,ssd_5,psu_5,case_3
+Enthusiast 1440p/4K Battlestation,149400,Gaming,4K,0.22,0.48,0.10,0.08,cpu_9,gpu_11,mb_9,ram_8,ssd_6,psu_5,case_4
+Top Tier 4K Ultimate Gaming,215800,Gaming,4K,0.20,0.55,0.08,0.07,cpu_9,gpu_15,mb_9,ram_8,ssd_8,psu_7,case_5
+Extreme Enthusiast Titan 4K,290500,Gaming,4K,0.18,0.58,0.08,0.07,cpu_9,gpu_16,mb_9,ram_10,ssd_8,psu_9,case_5
+Starter AI / Deep Learning,74700,Machine Learning,1080p,0.22,0.42,0.16,0.10,cpu_4,gpu_3,mb_4,ram_4,ssd_3,psu_3,case_2
+Pro Deep Learning & LLM Rig,132800,Machine Learning,1440p,0.20,0.45,0.18,0.08,cpu_7,gpu_8,mb_6,ram_10,ssd_6,psu_5,case_4
+High Performance AI Workstation,199200,Machine Learning,4K,0.22,0.48,0.14,0.08,cpu_10,gpu_12,mb_6,ram_10,ssd_8,psu_7,case_5
+Maximum LLM / AI Research Station,298800,Machine Learning,4K,0.18,0.55,0.12,0.07,cpu_12,gpu_16,mb_10,ram_10,ssd_8,psu_9,case_5
+Content Creator / 1080p Video,70550,Video Editing,1080p,0.28,0.32,0.18,0.12,cpu_6,gpu_3,mb_2,ram_4,ssd_5,psu_3,case_2
+4K Video Editing & 3D Rendering,124500,Video Editing,4K,0.26,0.38,0.18,0.10,cpu_7,gpu_7,mb_6,ram_10,ssd_6,psu_5,case_4
+Heavy 3D Studio & Motion Graphics,207500,Video Editing,4K,0.26,0.40,0.16,0.10,cpu_12,gpu_11,mb_9,ram_10,ssd_8,psu_7,case_5
+Software Engineer / Multi-VM,62250,Software Development,1080p,0.35,0.18,0.22,0.15,cpu_4,gpu_1,mb_4,ram_4,ssd_5,psu_2,case_1
+Full-Stack Dev & Container Lab,99600,Software Development,1440p,0.32,0.22,0.22,0.14,cpu_7,gpu_3,mb_5,ram_10,ssd_6,psu_4,case_3
+Big Data & High-Perf Dev Workstation,166000,Software Development,4K,0.32,0.25,0.22,0.12,cpu_11,gpu_7,mb_9,ram_10,ssd_8,psu_5,case_4

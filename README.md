@@ -253,9 +253,11 @@ AI_PC_Hardware_Recommendation_System/
 
 ### 1. Clone or Download the Repository
 ```bash
-git clone https://github.com/your-username/AI_PC_Hardware_Recommendation_System.git
-cd AI_PC_Hardware_Recommendation_System
+git clone https://github.com/prashantydv2007/AI-PC-HARDWARE-RECOMENDATION-SYSTEM-AI-SMARTBUILD-.git
+cd AI-PC-HARDWARE-RECOMENDATION-SYSTEM-AI-SMARTBUILD-
 ```
+
+*(Or run directly inside **GitHub Codespaces**: Click `<> Code` → `Codespaces` → `Create codespace on main`, then run `pip install -r requirements.txt` and `streamlit run app.py`.)*
 
 ### 2. Install Required Dependencies
 Ensure Python 3.10 or higher is installed, then run:

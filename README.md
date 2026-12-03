@@ -1,6 +1,7 @@
 # AI-Based PC & Laptop Hardware Recommendation System (AI SmartBuild)
 ### Neuro-Symbolic Generative AI Hardware Engine (Google Gemini Flash + Constraint Satisfaction)
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/prashantydv2007/AI-PC-HARDWARE-RECOMENDATION-SYSTEM-AI-SMARTBUILD-)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg?logo=python&logoColor=white)](#)
 [![Google Gemini Flash](https://img.shields.io/badge/AI%20Core-Google%20Gemini%20Flash-black.svg?logo=google&logoColor=white)](#)
 [![Streamlit](https://img.shields.io/badge/Web%20Dashboard-Streamlit-red.svg?logo=streamlit&logoColor=white)](#)

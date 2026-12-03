@@ -62,7 +62,16 @@ st.markdown("""
 <style>
     .stApp { background-color: #FFFFFF !important; color: #0F172A !important; }
     section[data-testid="stSidebar"] { background-color: #F8FAFC !important; border-right: 1px solid #E2E8F0 !important; }
-    section[data-testid="stSidebar"] * { color: #1E293B !important; }
+    section[data-testid="stSidebar"] label,
+    section[data-testid="stSidebar"] p,
+    section[data-testid="stSidebar"] span,
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3 { color: #1E293B !important; }
+    section[data-testid="stSidebar"] button[kind="primary"] * { color: #FFFFFF !important; }
+    div[data-baseweb="select"] > div,
+    div[data-baseweb="input"] > div,
+    textarea { background-color: #FFFFFF !important; color: #0F172A !important; border-color: #CBD5E1 !important; }
     .stSelectbox label, .stSlider label, .stRadio label, .stCheckbox label, .stTextArea label, .stTextInput label {
         color: #0F172A !important; font-weight: 600 !important;
     }
@@ -74,6 +83,8 @@ st.markdown("""
     .hw-price { display: inline-block; background: #F1F5F9; color: #000000; font-weight: 700; font-size: 0.92rem; padding: 3px 10px; border-radius: 5px; border: 1px solid #CBD5E1; margin-top: 8px; }
     .buy-link-btn { display: inline-block; padding: 4px 10px; border-radius: 5px; background: #000000; border: 1px solid #000000; color: #FFFFFF !important; font-size: 0.74rem; font-family: monospace; text-decoration: none; margin-right: 6px; margin-top: 6px; }
     .buy-link-btn:hover { background: #262626; color: #FFFFFF !important; }
+    .buy-link-btn-alt { display: inline-block; padding: 4px 10px; border-radius: 5px; background: #F1F5F9; border: 1px solid #CBD5E1; color: #0F172A !important; font-size: 0.74rem; font-family: monospace; text-decoration: none; margin-right: 6px; margin-top: 6px; }
+    .buy-link-btn-alt:hover { background: #E2E8F0; color: #000000 !important; }
     .kpi-box { background-color: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 12px 14px; text-align: center; }
     .kpi-label { font-size: 0.68rem; color: #64748B; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; }
     .kpi-value { font-size: 1.15rem; font-weight: 800; color: #000000; margin: 3px 0; }
@@ -303,7 +314,7 @@ with tab_rec:
                         <div class="hw-price">{format_inr(comp.get_price())}</div>
                         <div>
                             <a class="buy-link-btn" href="{comp.buy_link_amazon}" target="_blank">Amazon.in ↗</a>
-                            <a class="buy-link-btn" style="background:#F1F5F9; color:#0F172A !important; border:1px solid #CBD5E1;" href="{comp.buy_link_flipkart}" target="_blank">Flipkart ↗</a>
+                            <a class="buy-link-btn-alt" href="{comp.buy_link_flipkart}" target="_blank">Flipkart ↗</a>
                         </div>
                     </div>""", unsafe_allow_html=True)
     else:
@@ -326,7 +337,7 @@ with tab_rec:
                         <div class="hw-price">{format_inr(lap.get_price())}</div>
                         <div>
                             <a class="buy-link-btn" href="{lap.buy_link_amazon}" target="_blank">Amazon.in ↗</a>
-                            <a class="buy-link-btn" style="background:#F1F5F9; color:#0F172A !important; border:1px solid #CBD5E1;" href="{lap.buy_link_flipkart}" target="_blank">Flipkart ↗</a>
+                            <a class="buy-link-btn-alt" href="{lap.buy_link_flipkart}" target="_blank">Flipkart ↗</a>
                         </div>
                     </div>""", unsafe_allow_html=True)
 
@@ -341,7 +352,7 @@ with tab_vis:
             ax.set_facecolor("#FFFFFF")
             labels = [c.category.split("(")[0].strip() for c in paid]
             costs = [c.get_price() for c in paid]
-            blues = ["#000000", "#1E40AF", "#2563EB", "#3B82F6", "#60A5FA", "#93C5FD", "#CBD5E1"]
+            grays = ["#000000", "#262626", "#4B5563", "#6B7280", "#9CA3AF", "#CBD5E1", "#E5E7EB"]
             ax.pie(costs, labels=labels, autopct="%1.1f%%", startangle=140, colors=grays[:len(costs)],
                    textprops={"color": "#0F172A", "fontsize": 8}, wedgeprops={"edgecolor": "#FFFFFF", "linewidth": 1.5})
             ax.axis("equal")

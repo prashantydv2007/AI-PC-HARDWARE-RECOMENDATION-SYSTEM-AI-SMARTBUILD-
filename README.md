@@ -1,13 +1,16 @@
 # AI-Based PC & Laptop Hardware Recommendation System (AI SmartBuild)
 ### Neuro-Symbolic Generative AI Hardware Engine (Google Gemini Flash + Constraint Satisfaction)
 
+[![Live Web App](https://img.shields.io/badge/Live%20Web%20App-Open%20AI%20SmartBuild-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://7ytr93srtrc7qrmcarq5cw.streamlit.app/)
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/prashantydv2007/AI-PC-HARDWARE-RECOMENDATION-SYSTEM-AI-SMARTBUILD-)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg?logo=python&logoColor=white)](#)
 [![Google Gemini Flash](https://img.shields.io/badge/AI%20Core-Google%20Gemini%20Flash-black.svg?logo=google&logoColor=white)](#)
-[![Streamlit](https://img.shields.io/badge/Web%20Dashboard-Streamlit-red.svg?logo=streamlit&logoColor=white)](#)
+[![Streamlit](https://img.shields.io/badge/Web%20Dashboard-Streamlit-red.svg?logo=streamlit&logoColor=white)](https://7ytr93srtrc7qrmcarq5cw.streamlit.app/)
 [![Tkinter Desktop](https://img.shields.io/badge/Desktop%20GUI-Tkinter%20GUI-green.svg)](#)
 [![Architecture](https://img.shields.io/badge/Architecture-Neuro--Symbolic%20GenAI-purple.svg)](#)
 [![100% CSV-Free](https://img.shields.io/badge/Dataset%20Limitation-100%25%20CSV--Free-brightgreen.svg)](#)
+
+> **🚀 Try the Live Web App:** **[https://7ytr93srtrc7qrmcarq5cw.streamlit.app/](https://7ytr93srtrc7qrmcarq5cw.streamlit.app/)**
 
 ---
 
